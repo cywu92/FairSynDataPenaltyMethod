@@ -1,0 +1,42 @@
+2024-06-15 02:10:31,232 || INFO || ============================== 2024-06-15 02:10:31 ==============================
+2024-06-15 02:10:31,681 || INFO || ============================== (Start split_existing_dataset) ==============================
+2024-06-15 02:10:31,681 || INFO || Dataset: law
+2024-06-15 02:10:31,683 || INFO || Number_of_clients: 2
+2024-06-15 02:10:31,684 || INFO || Client_dr_ratio: [0.5, 0.5]
+2024-06-15 02:10:31,686 || INFO || Base directory: ./datasets/20240615_021000_2
+2024-06-15 02:10:31,759 || INFO || The DataFrame '(sensitive attr, label)' of law count as below (total: 20798):
+2024-06-15 02:10:31,760 || INFO || The DataFrame '(1, 1)' has 16114 rows; % of total: 77.48%.
+2024-06-15 02:10:31,762 || INFO || The DataFrame '(1, 0)' has 1377 rows; % of total: 6.62%.
+2024-06-15 02:10:31,763 || INFO || The DataFrame '(0, 1)' has 2391 rows; % of total: 11.50%.
+2024-06-15 02:10:31,764 || INFO || The DataFrame '(0, 0)' has 916 rows; % of total: 4.40%.
+2024-06-15 02:10:34,094 || INFO || Split 20.0% of the raw dataset as test sets for each client.
+2024-06-15 02:10:34,096 || INFO || Client data scaled using ROBUST method.
+2024-06-15 02:10:34,160 || INFO || Outliers detected for client 1: {'decile1b': 0, 'decile3': 0, 'lsat': 75, 'ugpa': 112, 'zfygpa': 22, 'zgpa': 23, 'fulltime': 605, 'fam_inc': 165, 'male': 0, 'tier': 0}
+2024-06-15 02:10:34,197 || INFO || Client 1 data statistics:
+2024-06-15 02:10:34,209 || INFO || The DataFrame '(sensitive attr, label)' of law_20240615_train_1.csv count as below (total: 8319):
+2024-06-15 02:10:34,210 || INFO || The DataFrame '(1, 1)' has 6459 rows; % of total: 77.64%.
+2024-06-15 02:10:34,211 || INFO || The DataFrame '(1, 0)' has 577 rows; % of total: 6.94%.
+2024-06-15 02:10:34,211 || INFO || The DataFrame '(0, 1)' has 912 rows; % of total: 10.96%.
+2024-06-15 02:10:34,212 || INFO || The DataFrame '(0, 0)' has 371 rows; % of total: 4.46%.
+2024-06-15 02:10:34,223 || INFO || The DataFrame '(sensitive attr, label)' of law_20240615_test_1.csv count as below (total: 2080):
+2024-06-15 02:10:34,223 || INFO || The DataFrame '(1, 1)' has 1615 rows; % of total: 77.64%.
+2024-06-15 02:10:34,224 || INFO || The DataFrame '(1, 0)' has 137 rows; % of total: 6.59%.
+2024-06-15 02:10:34,225 || INFO || The DataFrame '(0, 1)' has 233 rows; % of total: 11.20%.
+2024-06-15 02:10:34,225 || INFO || The DataFrame '(0, 0)' has 95 rows; % of total: 4.57%.
+2024-06-15 02:10:35,198 || INFO || Client 1: Train dataset saved to ./datasets/20240615_021000_2\law_20240615_train_1.csv.
+2024-06-15 02:10:35,198 || INFO || Client 1: Test dataset saved to ./datasets/20240615_021000_2\law_20240615_test_1.csv.
+2024-06-15 02:10:35,258 || INFO || Outliers detected for client 2: {'decile1b': 0, 'decile3': 0, 'lsat': 43, 'ugpa': 127, 'zfygpa': 29, 'zgpa': 23, 'fulltime': 609, 'fam_inc': 171, 'male': 0, 'tier': 0}
+2024-06-15 02:10:35,298 || INFO || Client 2 data statistics:
+2024-06-15 02:10:35,318 || INFO || The DataFrame '(sensitive attr, label)' of law_20240615_train_2.csv count as below (total: 8319):
+2024-06-15 02:10:35,318 || INFO || The DataFrame '(1, 1)' has 6421 rows; % of total: 77.18%.
+2024-06-15 02:10:35,319 || INFO || The DataFrame '(1, 0)' has 528 rows; % of total: 6.35%.
+2024-06-15 02:10:35,320 || INFO || The DataFrame '(0, 1)' has 998 rows; % of total: 12.00%.
+2024-06-15 02:10:35,321 || INFO || The DataFrame '(0, 0)' has 372 rows; % of total: 4.47%.
+2024-06-15 02:10:35,334 || INFO || The DataFrame '(sensitive attr, label)' of law_20240615_test_2.csv count as below (total: 2080):
+2024-06-15 02:10:35,335 || INFO || The DataFrame '(1, 1)' has 1619 rows; % of total: 77.84%.
+2024-06-15 02:10:35,336 || INFO || The DataFrame '(1, 0)' has 135 rows; % of total: 6.49%.
+2024-06-15 02:10:35,337 || INFO || The DataFrame '(0, 1)' has 248 rows; % of total: 11.92%.
+2024-06-15 02:10:35,337 || INFO || The DataFrame '(0, 0)' has 78 rows; % of total: 3.75%.
+2024-06-15 02:10:35,482 || INFO || Client 2: Train dataset saved to ./datasets/20240615_021000_2\law_20240615_train_2.csv.
+2024-06-15 02:10:35,483 || INFO || Client 2: Test dataset saved to ./datasets/20240615_021000_2\law_20240615_test_2.csv.
+2024-06-15 02:10:35,485 || INFO || ============================== (Done successfully) ==============================

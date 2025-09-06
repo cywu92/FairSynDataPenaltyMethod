@@ -1,0 +1,52 @@
+2025-03-24 23:46:37,626 || INFO || ============================== 2025-03-24 23:46:37 ==============================
+2025-03-24 23:46:37,626 || INFO || ============================== (Start split_existing_dataset) ==============================
+2025-03-24 23:46:37,626 || INFO || Dataset: law
+2025-03-24 23:46:37,626 || INFO || Number_of_clients: 2
+2025-03-24 23:46:37,626 || INFO || Client_dr_ratio: [0.5, 0.5]
+2025-03-24 23:46:37,626 || INFO || Base directory: ./datasets/20250324_234637_2
+2025-03-24 23:46:37,649 || INFO || The DataFrame '(sensitive attr, label)' of law count as below (total: 20798):
+2025-03-24 23:46:37,649 || INFO || The DataFrame '(1, 1)' has 16114 rows; % of total: 77.48%.
+2025-03-24 23:46:37,663 || INFO || The DataFrame '(1, 0)' has 1377 rows; % of total: 6.62%.
+2025-03-24 23:46:37,663 || INFO || The DataFrame '(0, 1)' has 2391 rows; % of total: 11.50%.
+2025-03-24 23:46:37,664 || INFO || The DataFrame '(0, 0)' has 916 rows; % of total: 4.40%.
+2025-03-24 23:46:37,664 || INFO || Splitting 2 clients with heterogenous data.
+2025-03-24 23:46:37,664 || INFO || Using alpha=2 for Dirichlet distribution.
+2025-03-24 23:46:37,667 || INFO || Proportions for (1, 1) for 2 clients: [0.61563546 0.38436454]
+2025-03-24 23:46:37,667 || INFO || Proportions for (1, 0) for 2 clients: [0.49999662 0.50000338]
+2025-03-24 23:46:37,668 || INFO || Proportions for (0, 1) for 2 clients: [0.61860753 0.38139247]
+2025-03-24 23:46:37,668 || INFO || Proportions for (0, 0) for 2 clients: [0.31411046 0.68588954]
+2025-03-24 23:46:37,672 || INFO || Client 1 data shape: (12374, 12)
+2025-03-24 23:46:37,675 || INFO || Client 2 data shape: (8420, 12)
+2025-03-24 23:46:37,675 || INFO || Split 20.0% of the raw dataset as test sets for each client.
+2025-03-24 23:46:37,676 || INFO || Client data scaled using ROBUST method.
+2025-03-24 23:46:43,253 || INFO || Bar chart for all clients saved to ./datasets/20250324_234637_2\law_all_clients_bar_a2.png.
+2025-03-24 23:46:43,579 || INFO || Pie chart for Client 1 saved to ./datasets/20250324_234637_2\law_client_1_pie_a2.png.
+2025-03-24 23:46:43,600 || INFO || Outliers detected for client 1: {'decile1b': 0, 'decile3': 0, 'lsat': 97, 'ugpa': 127, 'zfygpa': 30, 'zgpa': 41, 'fulltime': 696, 'fam_inc': 190, 'male': 0, 'tier': 915}
+2025-03-24 23:46:43,613 || INFO || Client 1 data statistics:
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(sensitive attr, label)' of law_20250324_train_1.csv count as below (total: 9899):
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(1, 1)' has 7928 rows; % of total: 80.09%.
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(1, 0)' has 553 rows; % of total: 5.59%.
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(0, 1)' has 1185 rows; % of total: 11.97%.
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(0, 0)' has 233 rows; % of total: 2.35%.
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(sensitive attr, label)' of law_20250324_test_1.csv count as below (total: 2475):
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(1, 1)' has 1992 rows; % of total: 80.48%.
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(1, 0)' has 135 rows; % of total: 5.45%.
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(0, 1)' has 294 rows; % of total: 11.88%.
+2025-03-24 23:46:43,616 || INFO || The DataFrame '(0, 0)' has 54 rows; % of total: 2.18%.
+2025-03-24 23:46:43,674 || INFO || Client 1: Train dataset saved to ./datasets/20250324_234637_2\law_20250324_train_1.csv.
+2025-03-24 23:46:43,674 || INFO || Client 1: Test dataset saved to ./datasets/20250324_234637_2\law_20250324_test_1.csv.
+2025-03-24 23:46:43,882 || INFO || Pie chart for Client 2 saved to ./datasets/20250324_234637_2\law_client_2_pie_a2.png.
+2025-03-24 23:46:43,896 || INFO || Outliers detected for client 2: {'decile1b': 0, 'decile3': 0, 'lsat': 92, 'ugpa': 13, 'zfygpa': 28, 'zgpa': 19, 'fulltime': 507, 'fam_inc': 148, 'male': 0, 'tier': 0}
+2025-03-24 23:46:43,909 || INFO || Client 2 data statistics:
+2025-03-24 23:46:43,914 || INFO || The DataFrame '(sensitive attr, label)' of law_20250324_train_2.csv count as below (total: 6736):
+2025-03-24 23:46:43,914 || INFO || The DataFrame '(1, 1)' has 4933 rows; % of total: 73.23%.
+2025-03-24 23:46:43,914 || INFO || The DataFrame '(1, 0)' has 562 rows; % of total: 8.34%.
+2025-03-24 23:46:43,915 || INFO || The DataFrame '(0, 1)' has 730 rows; % of total: 10.84%.
+2025-03-24 23:46:43,915 || INFO || The DataFrame '(0, 0)' has 511 rows; % of total: 7.59%.
+2025-03-24 23:46:43,916 || INFO || The DataFrame '(sensitive attr, label)' of law_20250324_test_2.csv count as below (total: 1684):
+2025-03-24 23:46:43,916 || INFO || The DataFrame '(1, 1)' has 1260 rows; % of total: 74.82%.
+2025-03-24 23:46:43,916 || INFO || The DataFrame '(1, 0)' has 126 rows; % of total: 7.48%.
+2025-03-24 23:46:43,920 || INFO || The DataFrame '(0, 1)' has 181 rows; % of total: 10.75%.
+2025-03-24 23:46:43,920 || INFO || The DataFrame '(0, 0)' has 117 rows; % of total: 6.95%.
+2025-03-24 23:46:43,955 || INFO || Client 2: Train dataset saved to ./datasets/20250324_234637_2\law_20250324_train_2.csv.
+2025-03-24 23:46:43,955 || INFO || Client 2: Test dataset saved to ./datasets/20250324_234637_2\law_20250324_test_2.csv.

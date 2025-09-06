@@ -1,0 +1,70 @@
+2024-07-31 00:23:40,491 || INFO || ============================== 2024-07-31 00:23:40 ==============================
+2024-07-31 00:23:40,491 || INFO || ============================== (Start split_existing_dataset) ==============================
+2024-07-31 00:23:40,491 || INFO || Dataset: dutch
+2024-07-31 00:23:40,491 || INFO || Number_of_clients: 4
+2024-07-31 00:23:40,491 || INFO || Client_dr_ratio: [0.25, 0.25, 0.25, 0.25]
+2024-07-31 00:23:40,491 || INFO || Base directory: ./datasets/20240731_002338_4
+2024-07-31 00:23:40,528 || INFO || The DataFrame '(sensitive attr, label)' of dutch count as below (total: 60420):
+2024-07-31 00:23:40,544 || INFO || The DataFrame '(1, 1)' has 18860 rows; % of total: 31.21%.
+2024-07-31 00:23:40,544 || INFO || The DataFrame '(1, 0)' has 11287 rows; % of total: 18.68%.
+2024-07-31 00:23:40,544 || INFO || The DataFrame '(0, 1)' has 9903 rows; % of total: 16.39%.
+2024-07-31 00:23:40,544 || INFO || The DataFrame '(0, 0)' has 20370 rows; % of total: 33.71%.
+2024-07-31 00:23:40,544 || INFO || Split 20.0% of the raw dataset as test sets for each client.
+2024-07-31 00:23:40,544 || INFO || Client data scaled using ROBUST method.
+2024-07-31 00:23:40,559 || INFO || Outliers detected for client 1: {'age': 14, 'household_position': 1406, 'household_size': 1651, 'prev_residence_place': 319, 'citizenship': 251, 'country_birth': 882, 'edu_level': 0, 'economic_status': 1832, 'cur_eco_activity': 361, 'Marital_status': 703}
+2024-07-31 00:23:40,571 || INFO || Client 1 data statistics:
+2024-07-31 00:23:40,584 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20240731_train_1.csv count as below (total: 12084):
+2024-07-31 00:23:40,584 || INFO || The DataFrame '(1, 1)' has 3787 rows; % of total: 31.34%.
+2024-07-31 00:23:40,584 || INFO || The DataFrame '(1, 0)' has 2270 rows; % of total: 18.79%.
+2024-07-31 00:23:40,584 || INFO || The DataFrame '(0, 1)' has 1976 rows; % of total: 16.35%.
+2024-07-31 00:23:40,584 || INFO || The DataFrame '(0, 0)' has 4051 rows; % of total: 33.52%.
+2024-07-31 00:23:40,592 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20240731_test_1.csv count as below (total: 3021):
+2024-07-31 00:23:40,592 || INFO || The DataFrame '(1, 1)' has 900 rows; % of total: 29.79%.
+2024-07-31 00:23:40,593 || INFO || The DataFrame '(1, 0)' has 607 rows; % of total: 20.09%.
+2024-07-31 00:23:40,593 || INFO || The DataFrame '(0, 1)' has 515 rows; % of total: 17.05%.
+2024-07-31 00:23:40,593 || INFO || The DataFrame '(0, 0)' has 999 rows; % of total: 33.07%.
+2024-07-31 00:23:40,647 || INFO || Client 1: Train dataset saved to ./datasets/20240731_002338_4\dutch_20240731_train_1.csv.
+2024-07-31 00:23:40,647 || INFO || Client 1: Test dataset saved to ./datasets/20240731_002338_4\dutch_20240731_test_1.csv.
+2024-07-31 00:23:40,668 || INFO || Outliers detected for client 2: {'age': 0, 'household_position': 1450, 'household_size': 1585, 'prev_residence_place': 300, 'citizenship': 237, 'country_birth': 897, 'edu_level': 0, 'economic_status': 1843, 'cur_eco_activity': 315, 'Marital_status': 732}
+2024-07-31 00:23:40,681 || INFO || Client 2 data statistics:
+2024-07-31 00:23:40,685 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20240731_train_2.csv count as below (total: 12084):
+2024-07-31 00:23:40,685 || INFO || The DataFrame '(1, 1)' has 3734 rows; % of total: 30.90%.
+2024-07-31 00:23:40,685 || INFO || The DataFrame '(1, 0)' has 2276 rows; % of total: 18.83%.
+2024-07-31 00:23:40,685 || INFO || The DataFrame '(0, 1)' has 1933 rows; % of total: 16.00%.
+2024-07-31 00:23:40,685 || INFO || The DataFrame '(0, 0)' has 4141 rows; % of total: 34.27%.
+2024-07-31 00:23:40,685 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20240731_test_2.csv count as below (total: 3021):
+2024-07-31 00:23:40,685 || INFO || The DataFrame '(1, 1)' has 977 rows; % of total: 32.34%.
+2024-07-31 00:23:40,685 || INFO || The DataFrame '(1, 0)' has 533 rows; % of total: 17.64%.
+2024-07-31 00:23:40,693 || INFO || The DataFrame '(0, 1)' has 513 rows; % of total: 16.98%.
+2024-07-31 00:23:40,693 || INFO || The DataFrame '(0, 0)' has 998 rows; % of total: 33.04%.
+2024-07-31 00:23:40,744 || INFO || Client 2: Train dataset saved to ./datasets/20240731_002338_4\dutch_20240731_train_2.csv.
+2024-07-31 00:23:40,745 || INFO || Client 2: Test dataset saved to ./datasets/20240731_002338_4\dutch_20240731_test_2.csv.
+2024-07-31 00:23:40,762 || INFO || Outliers detected for client 3: {'age': 18, 'household_position': 1393, 'household_size': 1588, 'prev_residence_place': 272, 'citizenship': 218, 'country_birth': 832, 'edu_level': 0, 'economic_status': 1772, 'cur_eco_activity': 350, 'Marital_status': 725}
+2024-07-31 00:23:40,774 || INFO || Client 3 data statistics:
+2024-07-31 00:23:40,780 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20240731_train_3.csv count as below (total: 12084):
+2024-07-31 00:23:40,780 || INFO || The DataFrame '(1, 1)' has 3795 rows; % of total: 31.41%.
+2024-07-31 00:23:40,781 || INFO || The DataFrame '(1, 0)' has 2239 rows; % of total: 18.53%.
+2024-07-31 00:23:40,781 || INFO || The DataFrame '(0, 1)' has 1997 rows; % of total: 16.53%.
+2024-07-31 00:23:40,781 || INFO || The DataFrame '(0, 0)' has 4053 rows; % of total: 33.54%.
+2024-07-31 00:23:40,785 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20240731_test_3.csv count as below (total: 3021):
+2024-07-31 00:23:40,785 || INFO || The DataFrame '(1, 1)' has 938 rows; % of total: 31.05%.
+2024-07-31 00:23:40,786 || INFO || The DataFrame '(1, 0)' has 595 rows; % of total: 19.70%.
+2024-07-31 00:23:40,786 || INFO || The DataFrame '(0, 1)' has 494 rows; % of total: 16.35%.
+2024-07-31 00:23:40,786 || INFO || The DataFrame '(0, 0)' has 994 rows; % of total: 32.90%.
+2024-07-31 00:23:40,842 || INFO || Client 3: Train dataset saved to ./datasets/20240731_002338_4\dutch_20240731_train_3.csv.
+2024-07-31 00:23:40,843 || INFO || Client 3: Test dataset saved to ./datasets/20240731_002338_4\dutch_20240731_test_3.csv.
+2024-07-31 00:23:40,861 || INFO || Outliers detected for client 4: {'age': 7, 'household_position': 1396, 'household_size': 1607, 'prev_residence_place': 288, 'citizenship': 263, 'country_birth': 880, 'edu_level': 0, 'economic_status': 1793, 'cur_eco_activity': 384, 'Marital_status': 700}
+2024-07-31 00:23:40,873 || INFO || Client 4 data statistics:
+2024-07-31 00:23:40,879 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20240731_train_4.csv count as below (total: 12084):
+2024-07-31 00:23:40,879 || INFO || The DataFrame '(1, 1)' has 3798 rows; % of total: 31.43%.
+2024-07-31 00:23:40,879 || INFO || The DataFrame '(1, 0)' has 2214 rows; % of total: 18.32%.
+2024-07-31 00:23:40,880 || INFO || The DataFrame '(0, 1)' has 1975 rows; % of total: 16.34%.
+2024-07-31 00:23:40,880 || INFO || The DataFrame '(0, 0)' has 4097 rows; % of total: 33.90%.
+2024-07-31 00:23:40,884 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20240731_test_4.csv count as below (total: 3021):
+2024-07-31 00:23:40,884 || INFO || The DataFrame '(1, 1)' has 931 rows; % of total: 30.82%.
+2024-07-31 00:23:40,885 || INFO || The DataFrame '(1, 0)' has 553 rows; % of total: 18.31%.
+2024-07-31 00:23:40,885 || INFO || The DataFrame '(0, 1)' has 500 rows; % of total: 16.55%.
+2024-07-31 00:23:40,885 || INFO || The DataFrame '(0, 0)' has 1037 rows; % of total: 34.33%.
+2024-07-31 00:23:40,940 || INFO || Client 4: Train dataset saved to ./datasets/20240731_002338_4\dutch_20240731_train_4.csv.
+2024-07-31 00:23:40,940 || INFO || Client 4: Test dataset saved to ./datasets/20240731_002338_4\dutch_20240731_test_4.csv.
+2024-07-31 00:23:40,942 || INFO || ============================== (Done successfully) ==============================

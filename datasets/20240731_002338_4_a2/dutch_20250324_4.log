@@ -1,0 +1,84 @@
+2025-03-24 23:59:18,566 || INFO || ============================== 2025-03-24 23:59:18 ==============================
+2025-03-24 23:59:18,567 || INFO || ============================== (Start split_existing_dataset) ==============================
+2025-03-24 23:59:18,567 || INFO || Dataset: dutch
+2025-03-24 23:59:18,567 || INFO || Number_of_clients: 4
+2025-03-24 23:59:18,568 || INFO || Client_dr_ratio: [0.25, 0.25, 0.25, 0.25]
+2025-03-24 23:59:18,570 || INFO || Base directory: ./datasets/20250324_235914_4
+2025-03-24 23:59:18,613 || INFO || The DataFrame '(sensitive attr, label)' of dutch count as below (total: 60420):
+2025-03-24 23:59:18,613 || INFO || The DataFrame '(1, 1)' has 18860 rows; % of total: 31.21%.
+2025-03-24 23:59:18,613 || INFO || The DataFrame '(1, 0)' has 11287 rows; % of total: 18.68%.
+2025-03-24 23:59:18,613 || INFO || The DataFrame '(0, 1)' has 9903 rows; % of total: 16.39%.
+2025-03-24 23:59:18,613 || INFO || The DataFrame '(0, 0)' has 20370 rows; % of total: 33.71%.
+2025-03-24 23:59:18,613 || INFO || Splitting 4 clients with heterogenous data.
+2025-03-24 23:59:18,613 || INFO || Using alpha=2 for Dirichlet distribution.
+2025-03-24 23:59:18,613 || INFO || Proportions for (1, 1) for 4 clients: [0.35980408 0.22463932 0.2077769  0.20777971]
+2025-03-24 23:59:18,613 || INFO || Proportions for (1, 0) for 4 clients: [0.41824084 0.25785963 0.10174023 0.2221593 ]
+2025-03-24 23:59:18,627 || INFO || Proportions for (0, 1) for 4 clients: [0.40041004 0.04324974 0.13445597 0.42188425]
+2025-03-24 23:59:18,627 || INFO || Proportions for (0, 0) for 4 clients: [0.5058691  0.16129816 0.12261207 0.21022066]
+2025-03-24 23:59:18,632 || INFO || Client 1 data shape: (25774, 12)
+2025-03-24 23:59:18,637 || INFO || Client 2 data shape: (10859, 12)
+2025-03-24 23:59:18,641 || INFO || Client 3 data shape: (8894, 12)
+2025-03-24 23:59:18,642 || INFO || Client 4 data shape: (14884, 12)
+2025-03-24 23:59:18,642 || INFO || Split 20.0% of the raw dataset as test sets for each client.
+2025-03-24 23:59:18,646 || INFO || Client data scaled using ROBUST method.
+2025-03-24 23:59:23,813 || INFO || Bar chart for all clients saved to ./datasets/20250324_235914_4\dutch_all_clients_bar_a2.png.
+2025-03-24 23:59:24,016 || INFO || Pie chart for Client 1 saved to ./datasets/20250324_235914_4\dutch_client_1_pie_a2.png.
+2025-03-24 23:59:24,049 || INFO || Outliers detected for client 1: {'age': 0, 'household_position': 2424, 'household_size': 2763, 'prev_residence_place': 495, 'citizenship': 427, 'country_birth': 1560, 'edu_level': 0, 'economic_status': 3065, 'cur_eco_activity': 558, 'Marital_status': 1317}
+2025-03-24 23:59:24,069 || INFO || Client 1 data statistics:
+2025-03-24 23:59:24,070 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20250324_train_1.csv count as below (total: 20619):
+2025-03-24 23:59:24,070 || INFO || The DataFrame '(1, 1)' has 5457 rows; % of total: 26.47%.
+2025-03-24 23:59:24,077 || INFO || The DataFrame '(1, 0)' has 3747 rows; % of total: 18.17%.
+2025-03-24 23:59:24,077 || INFO || The DataFrame '(0, 1)' has 3169 rows; % of total: 15.37%.
+2025-03-24 23:59:24,077 || INFO || The DataFrame '(0, 0)' has 8246 rows; % of total: 39.99%.
+2025-03-24 23:59:24,081 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20250324_test_1.csv count as below (total: 5155):
+2025-03-24 23:59:24,081 || INFO || The DataFrame '(1, 1)' has 1328 rows; % of total: 25.76%.
+2025-03-24 23:59:24,082 || INFO || The DataFrame '(1, 0)' has 973 rows; % of total: 18.87%.
+2025-03-24 23:59:24,082 || INFO || The DataFrame '(0, 1)' has 796 rows; % of total: 15.44%.
+2025-03-24 23:59:24,082 || INFO || The DataFrame '(0, 0)' has 2058 rows; % of total: 39.92%.
+2025-03-24 23:59:24,160 || INFO || Client 1: Train dataset saved to ./datasets/20250324_235914_4\dutch_20250324_train_1.csv.
+2025-03-24 23:59:24,160 || INFO || Client 1: Test dataset saved to ./datasets/20250324_235914_4\dutch_20250324_test_1.csv.
+2025-03-24 23:59:24,346 || INFO || Pie chart for Client 2 saved to ./datasets/20250324_235914_4\dutch_client_2_pie_a2.png.
+2025-03-24 23:59:24,359 || INFO || Outliers detected for client 2: {'age': 14, 'household_position': 984, 'household_size': 1157, 'prev_residence_place': 190, 'citizenship': 162, 'country_birth': 627, 'edu_level': 0, 'economic_status': 1272, 'cur_eco_activity': 1286, 'Marital_status': 474}
+2025-03-24 23:59:24,368 || INFO || Client 2 data statistics:
+2025-03-24 23:59:24,373 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20250324_train_2.csv count as below (total: 8687):
+2025-03-24 23:59:24,373 || INFO || The DataFrame '(1, 1)' has 3379 rows; % of total: 38.90%.
+2025-03-24 23:59:24,374 || INFO || The DataFrame '(1, 0)' has 2338 rows; % of total: 26.91%.
+2025-03-24 23:59:24,374 || INFO || The DataFrame '(0, 1)' has 337 rows; % of total: 3.88%.
+2025-03-24 23:59:24,374 || INFO || The DataFrame '(0, 0)' has 2633 rows; % of total: 30.31%.
+2025-03-24 23:59:24,377 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20250324_test_2.csv count as below (total: 2172):
+2025-03-24 23:59:24,378 || INFO || The DataFrame '(1, 1)' has 857 rows; % of total: 39.46%.
+2025-03-24 23:59:24,378 || INFO || The DataFrame '(1, 0)' has 572 rows; % of total: 26.34%.
+2025-03-24 23:59:24,378 || INFO || The DataFrame '(0, 1)' has 91 rows; % of total: 4.19%.
+2025-03-24 23:59:24,379 || INFO || The DataFrame '(0, 0)' has 652 rows; % of total: 30.02%.
+2025-03-24 23:59:24,425 || INFO || Client 2: Train dataset saved to ./datasets/20250324_235914_4\dutch_20250324_train_2.csv.
+2025-03-24 23:59:24,425 || INFO || Client 2: Test dataset saved to ./datasets/20250324_235914_4\dutch_20250324_test_2.csv.
+2025-03-24 23:59:24,605 || INFO || Pie chart for Client 3 saved to ./datasets/20250324_235914_4\dutch_client_3_pie_a2.png.
+2025-03-24 23:59:24,618 || INFO || Outliers detected for client 3: {'age': 8, 'household_position': 811, 'household_size': 966, 'prev_residence_place': 150, 'citizenship': 136, 'country_birth': 454, 'edu_level': 0, 'economic_status': 1081, 'cur_eco_activity': 240, 'Marital_status': 379}
+2025-03-24 23:59:24,630 || INFO || Client 3 data statistics:
+2025-03-24 23:59:24,635 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20250324_train_3.csv count as below (total: 7115):
+2025-03-24 23:59:24,635 || INFO || The DataFrame '(1, 1)' has 3122 rows; % of total: 43.88%.
+2025-03-24 23:59:24,635 || INFO || The DataFrame '(1, 0)' has 947 rows; % of total: 13.31%.
+2025-03-24 23:59:24,636 || INFO || The DataFrame '(0, 1)' has 1052 rows; % of total: 14.79%.
+2025-03-24 23:59:24,636 || INFO || The DataFrame '(0, 0)' has 1994 rows; % of total: 28.03%.
+2025-03-24 23:59:24,639 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20250324_test_3.csv count as below (total: 1779):
+2025-03-24 23:59:24,639 || INFO || The DataFrame '(1, 1)' has 796 rows; % of total: 44.74%.
+2025-03-24 23:59:24,639 || INFO || The DataFrame '(1, 0)' has 201 rows; % of total: 11.30%.
+2025-03-24 23:59:24,640 || INFO || The DataFrame '(0, 1)' has 279 rows; % of total: 15.68%.
+2025-03-24 23:59:24,640 || INFO || The DataFrame '(0, 0)' has 503 rows; % of total: 28.27%.
+2025-03-24 23:59:24,672 || INFO || Client 3: Train dataset saved to ./datasets/20250324_235914_4\dutch_20250324_train_3.csv.
+2025-03-24 23:59:24,672 || INFO || Client 3: Test dataset saved to ./datasets/20250324_235914_4\dutch_20250324_test_3.csv.
+2025-03-24 23:59:24,914 || INFO || Pie chart for Client 4 saved to ./datasets/20250324_235914_4\dutch_client_4_pie_a2.png.
+2025-03-24 23:59:24,930 || INFO || Outliers detected for client 4: {'age': 7, 'household_position': 1443, 'household_size': 1571, 'prev_residence_place': 307, 'citizenship': 255, 'country_birth': 882, 'edu_level': 0, 'economic_status': 1805, 'cur_eco_activity': 369, 'Marital_status': 723}
+2025-03-24 23:59:24,940 || INFO || Client 4 data statistics:
+2025-03-24 23:59:24,945 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20250324_train_4.csv count as below (total: 11907):
+2025-03-24 23:59:24,946 || INFO || The DataFrame '(1, 1)' has 3139 rows; % of total: 26.36%.
+2025-03-24 23:59:24,946 || INFO || The DataFrame '(1, 0)' has 2002 rows; % of total: 16.81%.
+2025-03-24 23:59:24,946 || INFO || The DataFrame '(0, 1)' has 3326 rows; % of total: 27.93%.
+2025-03-24 23:59:24,946 || INFO || The DataFrame '(0, 0)' has 3440 rows; % of total: 28.89%.
+2025-03-24 23:59:24,950 || INFO || The DataFrame '(sensitive attr, label)' of dutch_20250324_test_4.csv count as below (total: 2977):
+2025-03-24 23:59:24,951 || INFO || The DataFrame '(1, 1)' has 779 rows; % of total: 26.17%.
+2025-03-24 23:59:24,951 || INFO || The DataFrame '(1, 0)' has 505 rows; % of total: 16.96%.
+2025-03-24 23:59:24,951 || INFO || The DataFrame '(0, 1)' has 851 rows; % of total: 28.59%.
+2025-03-24 23:59:24,951 || INFO || The DataFrame '(0, 0)' has 842 rows; % of total: 28.28%.
+2025-03-24 23:59:24,995 || INFO || Client 4: Train dataset saved to ./datasets/20250324_235914_4\dutch_20250324_train_4.csv.
+2025-03-24 23:59:24,995 || INFO || Client 4: Test dataset saved to ./datasets/20250324_235914_4\dutch_20250324_test_4.csv.
