@@ -97,6 +97,8 @@ Due to the extensive detail of our experimental processes, we provide only summa
 This codebase incorporates elements inspired by and, in some cases, directly sourced from external projects. Specifically, we have used code snippets primarily for dataset processing from the following GitHub repository:
 
 - **FairFate**: https://github.com/teresalazar13/FAIR-FATE
+
+In addition, we adapted and fine-tuned the full algorithm implementations from:
 - **CTGAN**: https://github.com/DAI-Lab/CTGAN
 - **DP-CTGAN**: https://github.com/juliecious/CTGAN/tree/DP
 
