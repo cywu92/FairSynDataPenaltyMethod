@@ -1,6 +1,6 @@
 # A Bilevel Optimization Approach for Computing Synthetic Data to Mitigate Unfairness in Collaborative Machine Learning
 
-This repo provides an implementation of the algorithm proposed in ***"A Bilevel Optimization Approach for Computing Synthetic Data to Mitigate Unfairness in Collaborative Machine Learning"***, which is currently under review.
+This repo provides an implementation of the algorithm proposed in ***"A Bilevel Optimization Approach for Computing Synthetic Data to Mitigate Unfairness in Collaborative Machine Learning"***, published in *INFORMS Journal on Optimization*, 8(3), 2026. DOI: [10.1287/ijoo.2025.0091](https://doi.org/10.1287/ijoo.2025.0091).
 
 In this implementation, all experimental results are recorded and stored in a MySQL database. Users who wish to run this program must have MySQL installed locally and import the necessary table schemas. Please refer to the `DB_tableschema` directory for the table schemas needed to record experimental details. Additionally, you can configure the database connection by modifying the settings in `utils/db.py`. Below is an example of the MySQL database configuration:
 
